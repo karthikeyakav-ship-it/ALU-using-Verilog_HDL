@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+t=0 A= 20 B= 10 OUT= 30
+t=20000 A= 20 B= 10 OUT= 10
+t=30000 A= 20 B= 10 OUT=200
+t=40000 A= 20 B= 10 OUT=  2
+t=50000 A= 20 B= 10 OUT=  0
+t=70000 A= 20 B= 10 OUT= 30
+t=90000 A= 20 B= 10 OUT= 20
+t=100000 A= 20 B= 10 OUT= 80
+t=110000 A= 20 B= 10 OUT=  1
+t=120000 A= 20 B= 10 OUT=235
+t=130000 A= 20 B= 10 OUT=245
+$finish called at time : 140 ns : File "C:/Users/karth/OneDrive/Documents/2025 - 2026 EVEN SEM/2025 - 2026 EVEN SEM DIGITAL VLSI/Labexperiments/ALU/ALU.srcs/sim_1/new/ALU_tb.v" Line 139

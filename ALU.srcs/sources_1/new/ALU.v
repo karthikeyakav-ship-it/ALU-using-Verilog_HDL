@@ -60,7 +60,7 @@ module mux_6_1(
     input [7:0] a4,
     input [7:0] a5,
     input [2:0] s,
-    output reg [7:0] y
+    output [7:0] y
 );
 
     wire [7:0] w1, w2, w3, w4;
@@ -106,7 +106,7 @@ module ALU(
     assign c1 = a * b;
     assign d1 = (b != 0) ? a / b : 0;
     assign e1 = (b != 0) ? a % b : 0;
-    assign f1 = a ** b;
+    assign f1 = a > b? a - b : b - a ;
 
     // Logical Operations
     wire [7:0] a2,b2,c2,d2,e2,f2;

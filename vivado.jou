@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Jun 12 00:28:26 2026
+# Process ID         : 17848
+# Current directory  : C:/Users/karth/OneDrive/Documents/2025 - 2026 EVEN SEM/2025 - 2026 EVEN SEM DIGITAL VLSI/Labexperiments/ALU
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent26648 C:\Users\karth\OneDrive\Documents\2025 - 2026 EVEN SEM\2025 - 2026 EVEN SEM DIGITAL VLSI\Labexperiments\ALU\ALU.xpr
+# Log file           : C:/Users/karth/OneDrive/Documents/2025 - 2026 EVEN SEM/2025 - 2026 EVEN SEM DIGITAL VLSI/Labexperiments/ALU/vivado.log
+# Journal file       : C:/Users/karth/OneDrive/Documents/2025 - 2026 EVEN SEM/2025 - 2026 EVEN SEM DIGITAL VLSI/Labexperiments/ALU\vivado.jou
+# Running On         : Karthikeya
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16869 MB
+# Swap memory        : 14495 MB
+# Total Virtual      : 31364 MB
+# Available Virtual  : 6585 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/karth/OneDrive/Documents/2025 - 2026 EVEN SEM/2025 - 2026 EVEN SEM DIGITAL VLSI/Labexperiments/ALU/ALU.xpr}
+update_compile_order -fileset sources_1
